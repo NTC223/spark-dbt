@@ -1,0 +1,11 @@
+spark_dbt_iceberg:
+  outputs:
+    dev:
+      host: spark_engine
+      method: thrift
+      port: 10000
+      catalog: iceberg_catalog
+      schema: iceberg_db
+      threads: 4
+      type: spark
+  target: dev

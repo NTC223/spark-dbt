@@ -1,0 +1,43 @@
+version: '3.8'
+
+services:
+
+  spark:
+    image: bitnamilegacy/spark:3.5.0
+    container_name: spark_engine
+    environment:
+      - SPARK_MODE=master
+    ports:
+      - "8080:8080"
+      - "10000:10000"
+    volumes:
+      - ./spark-jars:/opt/bitnami/spark/jars_custom
+      - ./spark-conf/spark-defaults.conf:/opt/bitnami/spark/conf/spark-defaults.conf
+      - ./warehouse:/warehouse
+    command: >
+      bash -c "
+      /opt/bitnami/spark/bin/spark-sql -e 'CREATE NAMESPACE IF NOT EXISTS iceberg_catalog.default;' && \
+      /opt/bitnami/spark/bin/spark-submit \
+      --class org.apache.spark.sql.hive.thriftserver.HiveThriftServer2 \
+      --name 'Spark Thrift Server' \
+      --master 'local[*]' \
+      --conf spark.sql.defaultCatalog=iceberg_catalog
+      "
+    networks:
+      - spark_network
+
+  dbt:
+    image: ghcr.io/dbt-labs/dbt-spark:1.7.0
+    container_name: dbt_core
+    volumes:
+      - ./dbt_project:/usr/app/dbt_project
+      - ./dbt_profile:/root/.dbt
+    working_dir: /usr/app/dbt_project
+    networks:
+      - spark_network
+    depends_on:
+      - spark
+    entrypoint: ["/bin/sh", "-c", "sleep infinity"]
+networks:
+  spark_network:
+    driver: bridge

@@ -1,0 +1,98 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "b78d5528-1fd4-445b-ab44-6d1a30e3b752",
+  "location" : "/warehouse/default/None",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1773494127208,
+  "last-column-id" : 7,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "order_id",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 2,
+      "name" : "customer_id",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 3,
+      "name" : "order_date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 4,
+      "name" : "status",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "created_at",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 6,
+      "name" : "ingested_at",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 7,
+      "name" : "source_system",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "spark",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 3634094169625113581,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 3634094169625113581,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 3634094169625113581,
+    "timestamp-ms" : 1773494127208,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1773494078281",
+      "added-data-files" : "3",
+      "added-records" : "10",
+      "added-files-size" : "6673",
+      "changed-partition-count" : "1",
+      "total-records" : "10",
+      "total-files-size" : "6673",
+      "total-data-files" : "3",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "/warehouse/default/None/metadata/snap-3634094169625113581-1-cd2b2501-a739-4a2f-aeee-9c68efdb23f7.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1773494127208,
+    "snapshot-id" : 3634094169625113581
+  } ],
+  "metadata-log" : [ ]
+}

@@ -1,0 +1,91 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "8e7339f6-c1bf-4b3a-b99a-7fff498b3a76",
+  "location" : "/warehouse/iceberg_db/raw_orders",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1773496519405,
+  "last-column-id" : 5,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "order_id",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 2,
+      "name" : "customer_id",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 3,
+      "name" : "order_date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 4,
+      "name" : "status",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "created_at",
+      "required" : false,
+      "type" : "timestamptz"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "spark",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 2237715749353647890,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 2237715749353647890,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 2237715749353647890,
+    "timestamp-ms" : 1773496519405,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1773494078281",
+      "added-data-files" : "10",
+      "added-records" : "10",
+      "added-files-size" : "15131",
+      "changed-partition-count" : "1",
+      "total-records" : "10",
+      "total-files-size" : "15131",
+      "total-data-files" : "10",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "/warehouse/iceberg_db/raw_orders/metadata/snap-2237715749353647890-1-e480679d-2b19-4afd-8d5c-ed4947663253.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1773496519405,
+    "snapshot-id" : 2237715749353647890
+  } ],
+  "metadata-log" : [ {
+    "timestamp-ms" : 1773496519200,
+    "metadata-file" : "/warehouse/iceberg_db/raw_orders/metadata/v1.metadata.json"
+  } ]
+}

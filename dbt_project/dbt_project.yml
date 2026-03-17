@@ -1,0 +1,41 @@
+name: "spark_dbt_iceberg"
+version: "1.0.0"
+config-version: 2
+
+profile: "spark_dbt_iceberg"
+
+model-paths: ["models"]
+analysis-paths: ["analyses"]
+test-paths: ["tests"]
+seed-paths: ["seeds"]
+macro-paths: ["macros"]
+snapshot-paths: ["snapshots"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+seeds:
+  spark_dbt_iceberg:
+    +materialized: seed
+    +file_format: iceberg
+
+models:
+  spark_dbt_iceberg:
+    # Staging Layer:
+    staging:
+      +materialized: incremental_iceberg
+      +file_format: iceberg
+      +tags: ["staging", "raw"]
+
+    # Intermediate Layer:
+    intermediate:
+      +materialized: incremental_iceberg
+      +file_format: iceberg
+      +tags: ["intermediate", "cleaned"]
+
+    # Mart Layer:
+    marts:
+      +materialized: incremental_iceberg
+      +file_format: iceberg
+      +tags: ["marts", "business"]

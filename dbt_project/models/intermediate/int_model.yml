@@ -1,0 +1,19 @@
+version: 2
+
+models:
+  - name: int_order_amounts
+    description: "This model calculates the total amount for each order by summing up the product of quantity and price from the order items."
+    columns:
+      - name: order_id
+        description: "The unique identifier for each order."
+        tests:
+          - not_null
+          - unique
+      - name: total_item_price
+        description: "The total price for each order, calculated as the sum of quantity multiplied by price for all items in the order."
+      - name: order_last_updated_at
+        description: "The timestamp of the last update to the order, used for incremental loading."
+      - name: calculated_at
+        description: "The timestamp when the total item price was calculated."
+      - name: source_system
+        description: "The source system from which the order data was ingested."

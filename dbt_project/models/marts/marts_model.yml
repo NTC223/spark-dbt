@@ -1,0 +1,24 @@
+version: 2
+
+models:
+  - name: fct_orders
+    description: "Fact table for orders"
+    columns:
+      - name: order_id
+        description: "The unique identifier for each order."
+        tests:
+          - not_null
+          - unique
+      - name: customer_id
+        description: "The unique identifier for the customer who placed the order."
+        tests:
+          - not_null
+      - name: order_date
+        description: "The date when the order was placed."
+      - name: status
+        description: "The current status of the order (e.g., placed, shipped, completed, returned)."
+        tests:
+          - accepted_values:
+              values: ["placed", "shipped", "completed", "returned"]
+      - name: total_amount
+        description: "The total amount for the order."
