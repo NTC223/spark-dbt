@@ -1,0 +1,103 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "c10dbcca-eb18-42a9-9d33-4495df894901",
+  "location" : "/warehouse/staging_db/stg_order_items",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1773714066613,
+  "last-column-id" : 8,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "order_item_id",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 2,
+      "name" : "order_id",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 3,
+      "name" : "product_id",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 4,
+      "name" : "price",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 5,
+      "name" : "quantity",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 6,
+      "name" : "created_at",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 7,
+      "name" : "ingested_at",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 8,
+      "name" : "source_system",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "spark",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 5884516592300856705,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 5884516592300856705,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 5884516592300856705,
+    "timestamp-ms" : 1773714066613,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1773714051989",
+      "added-data-files" : "3",
+      "added-records" : "38",
+      "added-files-size" : "8422",
+      "changed-partition-count" : "1",
+      "total-records" : "38",
+      "total-files-size" : "8422",
+      "total-data-files" : "3",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "/warehouse/staging_db/stg_order_items/metadata/snap-5884516592300856705-1-38c455f9-4e60-453e-b7a2-e27f107284ea.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1773714066613,
+    "snapshot-id" : 5884516592300856705
+  } ],
+  "metadata-log" : [ ]
+}

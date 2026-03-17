@@ -1,0 +1,88 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "815009e7-de1d-45a0-a6ab-69fdd5a268fc",
+  "location" : "/warehouse/marts_db/fct_orders",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1773714071443,
+  "last-column-id" : 5,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "order_id",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 2,
+      "name" : "customer_id",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 3,
+      "name" : "order_date",
+      "required" : false,
+      "type" : "date"
+    }, {
+      "id" : 4,
+      "name" : "status",
+      "required" : false,
+      "type" : "string"
+    }, {
+      "id" : 5,
+      "name" : "total_amount",
+      "required" : false,
+      "type" : "double"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "spark",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 8993315400792734696,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 8993315400792734696,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 8993315400792734696,
+    "timestamp-ms" : 1773714071443,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1773714051989",
+      "added-data-files" : "1",
+      "added-records" : "10",
+      "added-files-size" : "1713",
+      "changed-partition-count" : "1",
+      "total-records" : "10",
+      "total-files-size" : "1713",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "/warehouse/marts_db/fct_orders/metadata/snap-8993315400792734696-1-8157637c-5849-47e6-899a-edc080f0f14a.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1773714071443,
+    "snapshot-id" : 8993315400792734696
+  } ],
+  "metadata-log" : [ ]
+}

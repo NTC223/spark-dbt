@@ -1,0 +1,88 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "984c706a-0d0d-4ca5-9c2a-4283b67a3bb5",
+  "location" : "/warehouse/intermediate_db/int_order_amounts",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1773714069734,
+  "last-column-id" : 5,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "order_id",
+      "required" : false,
+      "type" : "int"
+    }, {
+      "id" : 2,
+      "name" : "total_item_price",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 3,
+      "name" : "order_last_updated_at",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 4,
+      "name" : "calculated_at",
+      "required" : false,
+      "type" : "timestamptz"
+    }, {
+      "id" : 5,
+      "name" : "source_system",
+      "required" : false,
+      "type" : "string"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "spark",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 8089353391122003027,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 8089353391122003027,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 8089353391122003027,
+    "timestamp-ms" : 1773714069734,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1773714051989",
+      "added-data-files" : "1",
+      "added-records" : "10",
+      "added-files-size" : "1901",
+      "changed-partition-count" : "1",
+      "total-records" : "10",
+      "total-files-size" : "1901",
+      "total-data-files" : "1",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "/warehouse/intermediate_db/int_order_amounts/metadata/snap-8089353391122003027-1-b6d0d078-47a5-4701-88e4-a37160a90b3f.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1773714069734,
+    "snapshot-id" : 8089353391122003027
+  } ],
+  "metadata-log" : [ ]
+}

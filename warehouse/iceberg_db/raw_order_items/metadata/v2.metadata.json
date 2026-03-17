@@ -1,0 +1,96 @@
+{
+  "format-version" : 2,
+  "table-uuid" : "254d1db1-abe5-498c-8d62-437246d2793c",
+  "location" : "/warehouse/iceberg_db/raw_order_items",
+  "last-sequence-number" : 1,
+  "last-updated-ms" : 1773714064274,
+  "last-column-id" : 6,
+  "current-schema-id" : 0,
+  "schemas" : [ {
+    "type" : "struct",
+    "schema-id" : 0,
+    "fields" : [ {
+      "id" : 1,
+      "name" : "id",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 2,
+      "name" : "order_id",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 3,
+      "name" : "product_id",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 4,
+      "name" : "price",
+      "required" : false,
+      "type" : "double"
+    }, {
+      "id" : 5,
+      "name" : "quantity",
+      "required" : false,
+      "type" : "long"
+    }, {
+      "id" : 6,
+      "name" : "created_at",
+      "required" : false,
+      "type" : "timestamptz"
+    } ]
+  } ],
+  "default-spec-id" : 0,
+  "partition-specs" : [ {
+    "spec-id" : 0,
+    "fields" : [ ]
+  } ],
+  "last-partition-id" : 999,
+  "default-sort-order-id" : 0,
+  "sort-orders" : [ {
+    "order-id" : 0,
+    "fields" : [ ]
+  } ],
+  "properties" : {
+    "owner" : "spark",
+    "write.parquet.compression-codec" : "zstd"
+  },
+  "current-snapshot-id" : 3128729275429571822,
+  "refs" : {
+    "main" : {
+      "snapshot-id" : 3128729275429571822,
+      "type" : "branch"
+    }
+  },
+  "snapshots" : [ {
+    "sequence-number" : 1,
+    "snapshot-id" : 3128729275429571822,
+    "timestamp-ms" : 1773714064274,
+    "summary" : {
+      "operation" : "append",
+      "spark.app.id" : "local-1773714051989",
+      "added-data-files" : "12",
+      "added-records" : "38",
+      "added-files-size" : "22788",
+      "changed-partition-count" : "1",
+      "total-records" : "38",
+      "total-files-size" : "22788",
+      "total-data-files" : "12",
+      "total-delete-files" : "0",
+      "total-position-deletes" : "0",
+      "total-equality-deletes" : "0"
+    },
+    "manifest-list" : "/warehouse/iceberg_db/raw_order_items/metadata/snap-3128729275429571822-1-9c3e0502-ebb1-47ba-bcfe-83a194d017da.avro",
+    "schema-id" : 0
+  } ],
+  "statistics" : [ ],
+  "snapshot-log" : [ {
+    "timestamp-ms" : 1773714064274,
+    "snapshot-id" : 3128729275429571822
+  } ],
+  "metadata-log" : [ {
+    "timestamp-ms" : 1773714060920,
+    "metadata-file" : "/warehouse/iceberg_db/raw_order_items/metadata/v1.metadata.json"
+  } ]
+}
